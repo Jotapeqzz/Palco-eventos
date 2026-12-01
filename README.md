@@ -18,7 +18,7 @@ Abra o `index.html` em qualquer navegador moderno. Não precisa de instalação 
 
 ## Divisão das responsabilidades
 Integrante Marcos Gabriel e Miguel Victor — HTML/CSS e responsividade; 
-Integrante João Pedro — JS de eventos; 
-Integrante Iago Vinicius — JS de inscrições/participantes; 
-Integrante Iasmim Sales Rodrigues — documentação e tela;
+Integrante João Pedro — JS de participantes/index e documentação; 
+Integrante Iago Vinicius — JS de inscrições/eventos; 
+Integrante Iasmim Sales Rodrigues — documentação, telas e script.js;
 

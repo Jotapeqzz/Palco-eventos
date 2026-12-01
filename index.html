@@ -11,7 +11,7 @@
 <body>
   <header class="topo">
     <a class="logo" href="index.html" aria-label="Palco, gestão de eventos">
-      <span class="logo-p">P</span>
+      <img class="logo-img" src="assets/imagens/logo.png" alt="" width="40" height="40">
       <span class="logo-texto"><strong>palco<i>.</i></strong><small>GESTÃO DE EVENTOS</small></span>
     </a>
     <nav aria-label="Principal">
@@ -40,23 +40,15 @@
     </section>
 
     <section class="indicadores" aria-label="Indicadores">
-      <div class="indicador"><span class="icone">📅</span><div><b>0</b><small>Eventos cadastrados</small></div></div>
-      <div class="indicador"><span class="icone">👥</span><div><b>0</b><small>Participantes inscritos</small></div></div>
-      <div class="indicador"><span class="icone">🕒</span><div><b>0</b><small>Vagas disponíveis</small></div></div>
+      <div class="indicador"><span class="icone">📅</span><div><b id="stat-eventos">0</b><small>Eventos cadastrados</small></div></div>
+      <div class="indicador"><span class="icone">👥</span><div><b id="stat-inscritos">0</b><small>Participantes inscritos</small></div></div>
+      <div class="indicador"><span class="icone">🕒</span><div><b id="stat-vagas">0</b><small>Vagas disponíveis</small></div></div>
     </section>
 
     <section class="proximos">
       <p class="eyebrow">Fique por dentro</p>
       <h2>PRÓXIMOS EVENTOS</h2>
-      <article class="card-evento">
-        <span class="selo">Inscrições abertas</span>
-        <h3>Equipe Tech</h3>
-        <p class="desc">Um encontro para compartilhar ideias, criatividade e novas oportunidades.</p>
-        <p class="meta"><span>📅 05/12/2026</span><span>📍 Centro de Convenções</span></p>
-        <p class="meta"><span>0 inscritos</span><span>12 vagas restantes</span></p>
-        <div class="barra"><i style="width:0%"></i></div>
-        <a class="btn secundario cheio" href="inscricao.html">Quero participar</a>
-      </article>
+      <div class="lista-eventos" id="next-events"></div>
     </section>
 
     <section class="chamada">
@@ -68,5 +60,7 @@
       <a class="btn branco" href="eventos.html">Gerenciar eventos</a>
     </section>
   </main>
+  <script src="js/script.js"></script>
+  <script src="js/index.js"></script>
 </body>
 </html>
