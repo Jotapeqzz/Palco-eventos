@@ -51,7 +51,6 @@ palco-paginas/
 ├── assets/
 │   └── imagens/
 ├── README.md
-└── PLANEJAMENTO.md
 ```
 
 ## Como executar
