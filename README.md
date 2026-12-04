@@ -60,7 +60,7 @@ palco-paginas/
 3. Não é necessário instalar nada nem utilizar servidor.
 
 ## Divisão das responsabilidades
-- **Marcos Gabriel e Miguel Victor:** HTML, CSS e responsividade
-- **João Pedro:** JavaScript de participantes e página inicial, além da documentação
-- **Iago Vinicius:** JavaScript de inscrições e eventos
-- **Iasmim Sales Rodrigues:** documentação, telas e `script.js`
+- **Marcos Gabriel e Miguel Victor:** HTML, CSS e responsividade e Eventos.js
+- **João Pedro:** JavaScript de participantes e página inicial, além da documentação e Índex.js
+- **Iago Vinicius:** JavaScript de inscrições e telas
+- **Iasmim Sales Rodrigues:** documentação, telas e `script.js` 
