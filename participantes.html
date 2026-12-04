@@ -4,11 +4,54 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Participantes · Palco</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/participantes.css">
 </head>
 <body>
-  <header>
-    <h1>Palco</h1>
-    <nav><a href="index.html">Início</a> <a href="eventos.html">Eventos</a> <a href="inscricao.html">Inscrição</a> <a href="participantes.html">Participantes</a></nav>
+  <header class="topo">
+    <div class="topo-interno">
+      <a class="logo" href="index.html" aria-label="Palco, gestão de eventos">
+        <img class="logo-img" src="assets/imagens/logo.png" alt="" width="40" height="40">
+        <span class="logo-texto"><strong>palco<i>.</i></strong><small>GESTÃO DE EVENTOS</small></span>
+      </a>
+      <nav aria-label="Principal">
+        <a href="index.html">Início</a>
+        <a href="eventos.html">Eventos</a>
+        <a href="inscricao.html">Inscrição</a>
+        <a href="participantes.html" class="ativo">Participantes</a>
+      </nav>
+    </div>
   </header>
+
+  <main class="pagina">
+    <p class="eyebrow">Gestão de público</p>
+    <h1>Participantes</h1>
+    <p class="sub">Consulte as pessoas inscritas nos seus eventos.</p>
+
+    <div class="ferramentas">
+      <select class="filtro" id="participant-event" aria-label="Filtrar por evento">
+        <option value="">Todos eventos</option>
+      </select>
+      <input type="search" class="busca" id="participant-search" placeholder="Buscar participantes por nome ou email" aria-label="Buscar participante">
+    </div>
+
+    <p class="resumo" id="participants-summary" aria-live="polite"></p>
+
+    <section class="tabela">
+      <div class="rolagem">
+        <table>
+          <thead>
+            <tr><th>PARTICIPANTE</th><th>EMAIL</th><th>EVENTO</th><th>INSCRIÇÃO</th><th>AÇÃO</th></tr>
+          </thead>
+          <tbody id="participants-body"></tbody>
+        </table>
+      </div>
+      <p class="vazio" id="empty-participants" hidden>Nenhuma inscrição encontrada.</p>
+    </section>
+  </main>
+  <script src="js/script.js"></script>
+  <script src="js/participantes.js"></script>
 </body>
 </html>

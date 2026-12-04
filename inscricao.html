@@ -4,11 +4,53 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Inscrição · Palco</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/inscricao.css">
 </head>
 <body>
-  <header>
-    <h1>Palco</h1>
-    <nav><a href="index.html">Início</a> <a href="eventos.html">Eventos</a> <a href="inscricao.html">Inscrição</a> <a href="participantes.html">Participantes</a></nav>
+  <header class="topo">
+    <div class="topo-interno">
+      <a class="logo" href="index.html" aria-label="Palco, gestão de eventos">
+        <img class="logo-img" src="assets/imagens/logo.png" alt="" width="40" height="40">
+        <span class="logo-texto"><strong>palco<i>.</i></strong><small>GESTÃO DE EVENTOS</small></span>
+      </a>
+      <nav aria-label="Principal">
+        <a href="index.html">Início</a>
+        <a href="eventos.html">Eventos</a>
+        <a href="inscricao.html" class="ativo">Inscrição</a>
+        <a href="participantes.html">Participantes</a>
+      </nav>
+    </div>
   </header>
+
+  <main class="pagina estreita">
+    <p class="eyebrow">Garanta seu lugar</p>
+    <h1>Faça sua inscrição</h1>
+    <p class="sub">Preencha seus dados e escolha o evento</p>
+
+    <section class="painel">
+      <h2>NOVA INSCRIÇÃO</h2>
+      <form class="form" id="registration-form" novalidate>
+        <label class="campo" for="reg-name">Nome completo
+          <input type="text" id="reg-name" placeholder="Digite seu nome" required>
+        </label>
+        <label class="campo" for="reg-email">Email
+          <input type="email" id="reg-email" placeholder="@gmail.com" required>
+        </label>
+        <label class="campo" for="reg-event">Evento
+          <select id="reg-event" required>
+            <option value="">Selecione um evento</option>
+          </select>
+        </label>
+        <p class="info-vagas" id="reg-info" aria-live="polite"></p>
+        <button type="submit" class="btn primario enviar">Confirmar inscrição</button>
+      </form>
+    </section>
+    <p class="nota">Ao confirmar, sua inscrição será registrada neste navegador. A equipe organizadora poderá consultar os participantes na área correspondente.</p>
+  </main>
+  <script src="js/script.js"></script>
+  <script src="js/inscricao.js"></script>
 </body>
 </html>
