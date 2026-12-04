@@ -17,7 +17,7 @@ document.getElementById("stat-vagas").textContent = vagasAbertas;
 
 ordenarPorData(proximos);
 var html = "";
-for (var j = 0; j < proximos.length && j < 3; j++) { // só os 3 primeiros
+for (var j = 0; j < proximos.length && j < 3; j++) { 
   html += criarCard(proximos[j], false);
 }
 if (html == "") {

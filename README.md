@@ -63,4 +63,4 @@ palco-paginas/
 - **Marcos Gabriel e Miguel Victor:** HTML, CSS e responsividade e Eventos.js
 - **João Pedro:** JavaScript de participantes e página inicial, além da documentação e Índex.js
 - **Iago Vinicius:** JavaScript de inscrições e telas
-- **Iasmim Sales Rodrigues:** documentação, telas e `script.js` 
+- **Iasmim Sales Rodrigues:** documentação, telas e script.js
